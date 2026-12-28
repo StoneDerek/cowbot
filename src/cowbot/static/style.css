@@ -1,0 +1,267 @@
+@font-face {
+  font-family: "Press Start 2P";
+  src: url("fonts/press-start-2p.woff2") format("woff2");
+  font-display: swap;
+}
+
+@font-face {
+  font-family: "Azeret Mono";
+  src: url("fonts/azeret-mono.woff2") format("woff2");
+  font-weight: 100 900;
+  font-display: swap;
+}
+
+:root {
+  color-scheme: dark;
+  --background: #2c2c2e;
+  --panel: #3a3a3c;
+  --text: #ddd3d3;
+  --blue: #63a8f1;
+  --red: #f16363;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  display: flex;
+  flex-direction: column;
+  min-height: 100dvh;
+  margin: 0;
+  background: var(--background);
+  color: var(--text);
+  font: 1.05rem/1.6 "Azeret Mono", monospace;
+  font-variant-ligatures: none;
+}
+
+header {
+  position: relative;
+  padding: 2rem 1.25rem 1rem;
+  text-align: center;
+}
+
+h1 {
+  margin: 0;
+  font: 0.7rem/1.8 "Press Start 2P", monospace;
+}
+
+#mainLogo {
+  display: block;
+  width: 200px;
+  height: auto;
+  margin: 0 auto 1.25rem;
+  image-rendering: pixelated;
+}
+
+main {
+  flex: 1;
+  width: 100%;
+  max-width: calc(1100px + 2.5rem);
+  margin: 0 auto;
+  padding: 1rem 1.25rem 2rem;
+}
+
+#messages {
+  display: flex;
+  flex-direction: column;
+  gap: 1.25rem;
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+#messages > li {
+  overflow-wrap: anywhere;
+  scroll-margin: 1.25rem 0 10rem;
+}
+
+.user {
+  align-self: flex-end;
+  max-width: 75%;
+  padding: 0.6rem 1.1rem;
+  background: var(--panel);
+  white-space: pre-wrap;
+}
+
+.bot {
+  width: 100%;
+  max-width: 850px;
+}
+
+.bot > :is(ol, ul, table, pre) {
+  margin: 1rem 0;
+}
+
+.bot > :first-child {
+  margin-top: 0;
+}
+
+.bot :is(h1, h2, h3, h4, h5, h6) {
+  margin: 1.5rem 0 0.75rem;
+  font: 700 1.1rem/1.5 "Azeret Mono", monospace;
+}
+
+.bot :is(table, pre) {
+  display: block;
+  max-width: 100%;
+  overflow-x: auto;
+  overflow-wrap: normal;
+}
+
+.bot table {
+  border-collapse: collapse;
+}
+
+.bot :is(th, td) {
+  padding: 0.35rem 0.75rem;
+  border: 2px solid #5a5a5e;
+  text-align: left;
+}
+
+.sources {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.25rem 1.25rem;
+  margin-top: 1rem;
+  font-size: 0.85rem;
+}
+
+.progress {
+  opacity: 0.75;
+}
+
+.error {
+  padding: 0.6rem 1.1rem;
+  border-left: 5px solid var(--red);
+  background: var(--panel);
+}
+
+a {
+  color: var(--blue);
+}
+
+footer {
+  position: sticky;
+  bottom: 0;
+  padding: 1rem 1.25rem 0.75rem;
+  background: var(--panel);
+}
+
+#questionForm {
+  display: flex;
+  align-items: flex-end;
+  gap: 1rem;
+  max-width: 1100px;
+  margin: 0 auto;
+}
+
+#inputBox {
+  flex: 1;
+  min-width: 0;
+  min-height: 60px;
+  max-height: 200px;
+  padding: 0.65rem 0.75rem;
+  border: 5px solid var(--text);
+  border-radius: 0;
+  background: var(--panel);
+  color: inherit;
+  font: inherit;
+  resize: none;
+}
+
+#inputBox::placeholder {
+  color: var(--text);
+  opacity: 0.7;
+}
+
+#notice {
+  margin: 0.6rem 0 0;
+  font-size: 0.8rem;
+  text-align: center;
+}
+
+button {
+  width: 60px;
+  height: 60px;
+  flex: none;
+  padding: 0;
+  border: 5px solid var(--text);
+  background: var(--background);
+  color: var(--text);
+  font: 1rem "Press Start 2P", monospace;
+  cursor: pointer;
+}
+
+#clearButton {
+  position: absolute;
+  top: 1.25rem;
+  right: 1.25rem;
+}
+
+:is(button, #inputBox, a):focus-visible {
+  outline: 3px solid var(--blue);
+  outline-offset: 3px;
+}
+
+#inputBox:focus-visible {
+  border-color: var(--blue);
+  outline: none;
+}
+
+button:enabled:hover {
+  border-color: var(--blue);
+  background: var(--panel);
+  color: var(--blue);
+}
+
+#clearButton:enabled:hover {
+  border-color: var(--red);
+  color: var(--red);
+}
+
+button:enabled:active {
+  transform: translateY(3px);
+}
+
+button:disabled {
+  opacity: 0.4;
+  cursor: default;
+}
+
+/* Wide enough for the button to stay in view without covering the chat. */
+@media (min-width: 1280px) {
+  #clearButton {
+    position: fixed;
+  }
+}
+
+@media (max-width: 600px) {
+  body {
+    font-size: 0.95rem;
+  }
+
+  header {
+    padding-top: 1.25rem;
+  }
+
+  h1 {
+    font-size: 0.55rem;
+  }
+
+  #mainLogo {
+    width: 140px;
+  }
+
+  button {
+    width: 48px;
+    height: 48px;
+  }
+
+  #inputBox {
+    min-height: 48px;
+    padding: 0.4rem 0.6rem;
+    /* Safari on iPhone zooms in on any input with text smaller than 16px. */
+    font-size: 16px;
+  }
+}

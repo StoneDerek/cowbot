@@ -1,0 +1,62 @@
+[
+  {
+    "question": "How much force would it take to tip over a cow?",
+    "expected_url": "https://en.wikipedia.org/wiki/Cow_tipping"
+  },
+  {
+    "question": "What is the largest part of a cow's stomach?",
+    "expected_url": "https://en.wikipedia.org/wiki/Rumen"
+  },
+  {
+    "question": "What happens to a female calf born as the twin of a male?",
+    "expected_url": "https://en.wikipedia.org/wiki/Freemartin"
+  },
+  {
+    "question": "Why do farmers feed magnets to cows?",
+    "expected_url": "https://en.wikipedia.org/wiki/Hardware_disease"
+  },
+  {
+    "question": "How much milk does a Holstein give in a year?",
+    "expected_url": "https://en.wikipedia.org/wiki/Holstein_Friesian"
+  },
+  {
+    "question": "What color are Highland cattle?",
+    "expected_url": "https://en.wikipedia.org/wiki/Highland_cattle"
+  },
+  {
+    "question": "Which breed is known for double muscling?",
+    "expected_url": "https://en.wikipedia.org/wiki/Belgian_Blue"
+  },
+  {
+    "question": "When was rinderpest wiped out?",
+    "expected_url": "https://en.wikipedia.org/wiki/Rinderpest"
+  },
+  {
+    "question": "What causes mad cow disease?",
+    "expected_url": "https://en.wikipedia.org/wiki/Bovine_spongiform_encephalopathy"
+  },
+  {
+    "question": "Why is Wagyu beef so marbled?",
+    "expected_url": "https://en.wikipedia.org/wiki/Wagyu"
+  },
+  {
+    "question": "Which disease comes from low blood calcium after calving?",
+    "expected_url": "https://en.wikipedia.org/wiki/Milk_fever"
+  },
+  {
+    "question": "How can you tell how old a cow is?",
+    "expected_url": "https://en.wikipedia.org/wiki/Cattle_age_determination"
+  },
+  {
+    "question": "When did the aurochs die out?",
+    "expected_url": "https://en.wikipedia.org/wiki/Aurochs"
+  },
+  {
+    "question": "What is silage made from?",
+    "expected_url": "https://en.wikipedia.org/wiki/Silage"
+  },
+  {
+    "question": "Which breed has a white belt around its middle?",
+    "expected_url": "https://en.wikipedia.org/wiki/Belted_Galloway"
+  }
+]
